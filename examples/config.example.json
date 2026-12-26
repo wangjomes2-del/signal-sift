@@ -1,0 +1,1 @@
+{"feeds":[{"name":"simonwillison","url":"https://simonwillison.net/atom/everything/"},{"name":"huggingface-blog","url":"https://huggingface.co/blog/feed.xml"}],"github_repos":["python/cpython"],"hackernews_limit":30,"keywords":{"agent":1.5,"ai":1.0,"benchmark":1.0,"free":0.5,"open source":1.0,"release":0.5},"scorer":"keyword"}
